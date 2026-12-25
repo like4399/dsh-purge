@@ -62,6 +62,9 @@
     "url": "https://github.com/YuJunZhiXue/dsh-purge/issues"
   },
   "dsh": {
+    "engines": {
+      "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+    },
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
@@ -89,7 +92,8 @@
     "@deepseek-ai/cordis": "^4.0.1"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=18",
+    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
   },
-  "dshTarget": "0.2.0-rc.2"
+  "dshTarget": "0.3.0-rc.5"
 }
